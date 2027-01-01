@@ -14,7 +14,7 @@ A collection of C++ implementations, lab exercises, and small academic projects 
 
 ## Repository layout
 
-The repository currently keeps individual exercises as separate `.cpp` files. File names reflect the original coursework and practice history; some legacy names may be inconsistent.
+The repository keeps individual exercises as separate `.cpp` files. File names reflect the original coursework and practice history; some legacy names may be inconsistent.
 
 ## Run an individual program
 
@@ -25,7 +25,7 @@ g++ "merge sort.cpp" -std=c++17 -Wall -Wextra -o merge-sort
 ./merge-sort
 ```
 
-On Windows PowerShell, run the generated executable with:
+On Windows PowerShell:
 
 ```powershell
 .\merge-sort.exe
@@ -43,10 +43,6 @@ Replace the source filename with the exercise you want to compile. Not every sou
 
 **Uzair Ali** · [GitHub](https://github.com/UzairAliSheikh786)
 
-## Search Keywords
-
-data-structures, algorithms, cpp, c-plus-plus, sorting-algorithms, searching-algorithms, linked-list, stack, queue, recursion, computer-science, dsa
-
-## Search Keywords
+## Search keywords
 
 data-structures, algorithms, cpp, c-plus-plus, sorting-algorithms, searching-algorithms, linked-list, stack, queue, recursion, computer-science, dsa

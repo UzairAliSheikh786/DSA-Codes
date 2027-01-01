@@ -43,6 +43,6 @@ Replace the source filename with the exercise you want to compile. Not every sou
 
 **Uzair Ali** · [GitHub](https://github.com/UzairAliSheikh786)
 
-## Search keywords
+## Search Keywords
 
-data-structures, algorithms, cpp, c-plus-plus, sorting-algorithms, searching-algorithms, linked-list, stack, queue, recursion, computer-science, dsa
+data-structures, algorithms, dsa, cpp, c-plus-plus, arrays, searching-algorithms, sorting-algorithms, bubble-sort, selection-sort, merge-sort, quick-sort, linked-list, singly-linked-list, circular-linked-list, stack, queue, circular-queue, deque, priority-queue, recursion, expression-conversion, infix-to-postfix, postfix-evaluation, parentheses-checking, problem-solving, computer-science, programming-labs, gcc, cpp17
